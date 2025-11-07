@@ -1,5 +1,5 @@
 // TMDB API Service
-const TMDB_API_KEY = "8b1bb525f738a87fc0a52f706522ab2c";
+const TMDB_API_KEY = import.meta.env.VITE_TMDB_API_KEY;
 const TMDB_BASE_URL = "https://api.themoviedb.org/3";
 
 export interface TMDBMovie {
